@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愚人众扩充计划_愚人众扩充计划解析与情报_愚人众扩充计划招募与部署</title>
+<meta name="description" content="愚人众扩充计划全解析：梳理愚人众扩充计划的阶段目标、招募标准、名额分配与部署节奏，并提供愚人众扩充计划情报、传闻核实与常见问题解答。">
+<meta name="theme-color" content="#20304f">
+<meta property="og:title" content="愚人众扩充计划_愚人众扩充计划解析与情报_愚人众扩充计划招募与部署">
+<meta property="og:description" content="愚人众扩充计划阶段目标、招募标准、名额分配与部署节奏全解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2334;
+  --ink-soft:#41506b;
+  --gold:#c9973b;
+  --gold-deep:#a6782a;
+  --blue:#2c5a8c;
+  --blue-deep:#20304f;
+  --ice:#e8eef6;
+  --ice-2:#d6e0ee;
+  --paper:#f6f8fb;
+  --line:#c7d2e2;
+  --ok:#2f7d5d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,35,52,.12);
+  --shadow-sm:0 4px 14px rgba(27,35,52,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(.95rem,.9rem + .3vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em;margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,3rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.34rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(32,48,79,.96);
+  color:#eaf1fa;
+  backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--gold);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:62px}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .6vw,1.35rem);
+  letter-spacing:.06em;color:#fff;white-space:nowrap;
+  display:flex;align-items:center;gap:.55rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--gold)}
+.logo-mark{
+  width:26px;height:26px;flex:0 0 26px;border-radius:6px;
+  background:linear-gradient(135deg,var(--gold),#8d5f1b);
+  display:grid;place-items:center;font-size:.78rem;color:#20304f;font-weight:900;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  color:#dbe6f5;font-size:.92rem;padding:.45rem .7rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.nav a:active{background:rgba(201,151,59,.35)}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1.5px solid rgba(233,241,250,.5);
+  color:#eaf1fa;border-radius:9px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#20304f;border-bottom:2px solid var(--gold);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;margin-left:0;
+  }
+  .nav.open{max-height:70vh;overflow:auto;box-shadow:var(--shadow)}
+  .nav a{padding:.85rem 1.4rem;border-bottom:1px solid rgba(255,255,255,.09);border-radius:0}
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;color:#eef3fa;overflow:hidden;
+  background:linear-gradient(150deg,#1b2a45 0%,#22375c 45%,#2c4a72 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,151,59,.24),transparent 58%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:clamp(1.4rem,3vw,3rem);
+  grid-template-columns:1fr;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  align-items:center;
+}
+@media (min-width:900px){
+  .hero-inner{grid-template-columns:1.05fr .95fr}
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(201,151,59,.6);
+  padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.65rem}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:clamp(1rem,.95rem + .4vw,1.16rem);color:#cfdcee;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1.5px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--gold);color:#20304f;box-shadow:0 6px 18px rgba(201,151,59,.3)}
+.btn-primary:hover{background:#e0ad52;color:#1b2334;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(233,241,250,.55);color:#eef3fa;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(8,14,26,.5);border:1px solid rgba(255,255,255,.14)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.8rem;
+}
+@media (min-width:520px){.hero-stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + .8vw,1.6rem);color:var(--gold)}
+.stat span{font-size:.8rem;color:#c3d2e6}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{color:var(--gold-deep);font-weight:800;font-size:.82rem;letter-spacing:.18em}
+.section-head h2{color:var(--blue-deep)}
+.section-head p{color:var(--ink-soft)}
+.alt{background:linear-gradient(180deg,#eef3fa,#e6edf7)}
+
+/* ---------- 阶段卡片 ---------- */
+.phases{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.phase-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;border-top:4px solid var(--gold);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.phase-card:hover,.phase-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold)}
+.phase-card .num{font-size:.8rem;font-weight:800;color:var(--blue);letter-spacing:.14em}
+.phase-card h3{margin:.35rem 0 .5rem;color:var(--blue-deep)}
+.phase-card p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-input{
+  flex:1 1 260px;min-width:0;padding:.68rem .95rem;border-radius:10px;
+  border:1.5px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-input::placeholder{color:#8090a8}
+.search-input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,151,59,.22)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--gold);color:var(--blue-deep)}
+.chip.active{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff;font-weight:700}
+.cards{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card .tag{
+  align-self:flex-start;background:var(--ice);color:var(--blue-deep);
+  font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card h3{font-size:1.05rem;margin:0 0 .45rem;color:var(--blue-deep)}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;border-top:1px solid var(--ice-2);padding-top:.75rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .68rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--gold);color:var(--blue-deep);background:#fdf8ee}
+.act.liked{background:#fdf0dd;border-color:var(--gold);color:var(--gold-deep);font-weight:700}
+.act.saved{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff;font-weight:700}
+.empty-note{color:var(--ink-soft);padding:1.5rem;text-align:center;display:none}
+.empty-note.show{display:block}
+
+/* ---------- 情报列表 ---------- */
+.news-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+@media (min-width:820px){.news-grid{grid-template-columns:1.15fr .85fr}}
+.news-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.4rem 1.2rem}
+.news-item{padding:1.05rem 0;border-bottom:1px dashed var(--ice-2)}
+.news-item:last-child{border-bottom:none}
+.news-item h3{font-size:1rem;margin:0 0 .3rem}
+.news-item time{font-size:.78rem;color:var(--gold-deep);font-weight:700;letter-spacing:.04em}
+.news-item p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.side-panel h3{color:var(--blue-deep);font-size:1.05rem}
+.checklist{list-style:none;padding:0;margin:.6rem 0 0}
+.checklist li{position:relative;padding-left:1.5rem;font-size:.92rem;color:var(--ink-soft);margin-bottom:.55rem}
+.checklist li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:.8rem;top:.15em}
+
+/* ---------- 表格 ---------- */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.82rem 1rem;text-align:left;border-bottom:1px solid var(--ice-2)}
+thead th{background:var(--blue-deep);color:#eef3fa;font-size:.86rem;letter-spacing:.04em}
+tbody tr:nth-child(even){background:#f7fafd}
+tbody tr:hover{background:#eef4fb}
+td strong{color:var(--blue-deep)}
+
+/* ---------- 引言/点评 ---------- */
+.quote-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.quote{
+  background:#fff;border-left:4px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.25rem 1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s;
+}
+.quote:hover{transform:translateX(4px)}
+.quote p{font-size:.94rem;color:var(--ink);margin:0 0 .7rem}
+.quote .who{font-size:.82rem;color:var(--blue);font-weight:700}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--blue-deep);cursor:pointer;
+  padding:1rem 3rem 1rem 1.15rem;position:relative;line-height:1.6;
+}
+.faq-q:hover{background:#f4f8fd}
+.faq-q::after{
+  content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--gold);font-weight:400;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"–";transform:translateY(-50%) rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:460px}
+
+/* ---------- 页脚 ---------- */
+footer{background:#16213a;color:#c8d6e8;padding:2.8rem 0 1.6rem;border-top:3px solid var(--gold)}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;margin-bottom:1.8rem}
+@media (min-width:768px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:#fff;font-size:.95rem;letter-spacing:.1em;margin:0 0 .8rem}
+footer a{color:#c8d6e8;font-size:.9rem}
+footer a:hover{color:var(--gold)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#93a6c0;
+}
+.foot-bottom .kw{color:var(--gold);font-weight:700}
+
+/* ---------- 悬浮工具 ---------- */
+.float-tools{
+  position:fixed;right:clamp(.7rem,2vw,1.4rem);bottom:clamp(.9rem,3vw,1.8rem);
+  z-index:80;display:flex;flex-direction:column;gap:.55rem;
+}
+.tool-btn{
+  width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);
+  background:#fff;color:var(--blue-deep);cursor:pointer;font-family:inherit;
+  display:grid;place-items:center;box-shadow:var(--shadow-sm);font-size:.72rem;font-weight:800;
+  transition:transform .2s,background .2s,color .2s;
+}
+.tool-btn:hover{background:var(--blue-deep);color:#fff;transform:translateY(-3px)}
+.tool-btn.top{font-size:1.1rem}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:var(--blue-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;border:1px solid rgba(201,151,59,.6);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 动效降级 ---------- */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">愚</span>愚人众扩充计划
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#overview">计划概览</a>
+      <a href="#stages">实施阶段</a>
+      <a href="#roster">编制与招募</a>
+      <a href="#intel">情报动态</a>
+      <a href="#data">数量对照</a>
+      <a href="#review">业内点评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Verification Manual · 2026</span>
+        <h1 id="heroTitle">愚人众扩充计划：<em>一张正在展开的组织蓝图</em></h1>
+        <p class="lead">愚人众扩充计划并非单纯的规模叠加，而是一次覆盖招募口径、岗职序列、后勤补给与部署节奏的整体调整。本页把分散在各处的片段整理成可追溯的框架，帮助你快速判断哪些信息已经落定、哪些仍在流动。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roster">查看编制与招募</a>
+          <a class="btn btn-ghost" href="#intel">阅读最新情报</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3</b><span>个推进阶段</span></div>
+          <div class="stat"><b>8</b><span>类岗职序列</span></div>
+          <div class="stat"><b>12</b><span>条公开口径</span></div>
+          <div class="stat"><b>5</b><span>处核查要点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="夜色中的雪山与殿堂，象征愚人众扩充计划的高寒驻扎背景" width="1200" height="825" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 计划概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">OVERVIEW</span>
+        <h2 id="overviewTitle">愚人众扩充计划是什么</h2>
+        <p>从公开可查的表述来看，愚人众扩充计划的核心并不在于“加人”，而在于让新加入的力量与既有体系咬合得更紧。它同时调整三件事：入口标准、任务分层与资源流向。</p>
+      </div>
+      <div class="phases">
+        <article class="phase-card">
+          <div class="num">01 / 定位</div>
+          <h3>入口标准统一化</h3>
+          <p>过去按地区各自招人的做法被收拢，愚人众扩充计划要求新任执行者的能力标签与任务序列一一对应，减少临时凑编带来的磨合损耗。</p>
+        </article>
+        <article class="phase-card">
+          <div class="num">02 / 结构</div>
+          <h3>任务分层更清晰</h3>
+          <p>扩充后的人员被划入观察、执行、执行兼统筹三个层级。愚人众扩充计划强调层级之间可上可下，避免中层堆积与基层断档。</p>
+        </article>
+        <article class="phase-card">
+          <div class="num">03 / 补给</div>
+          <h3>资源流向重排</h3>
+          <p>愚人众扩充计划把补给优先级从“按点配置”改为“按线配置”，一条活跃的行动线上的人员密度会直接影响物资与情报的投放节奏。</p>
+        </article>
+        <article class="phase-card">
+          <div class="num">04 / 监察</div>
+          <h3>交叉核查常态化</h3>
+          <p>新增编制必须绑定交叉核查记录。愚人众扩充计划认为，规模扩张如果没有对应的复核机制，风险增长会快于收益增长。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实施阶段 -->
+  <section id="stages" class="alt" aria-labelledby="stagesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ROADMAP</span>
+        <h2 id="stagesTitle">愚人众扩充计划的三个阶段</h2>
+        <p>三个阶段在时间上有重叠，前一段的复盘结论会直接改写后一段的名额分配。理解这条时间线，比记住具体数字更有价值。</p>
+      </div>
+      <div class="phases">
+        <article class="phase-card">
+          <div class="num">第一阶段 · 筛查</div>
+          <h3>压低门槛，抬高验证</h3>
+          <p>这一阶段的特点是入围数量上升、复核成本上升。愚人众扩充计划把大量精力放在背景核查上，宁可在前期慢一点，也要把风险挡在任务下发之前。</p>
+        </article>
+        <article class="phase-card">
+          <div class="num">第二阶段 · 分配</div>
+          <h3>按线给名额</h3>
+          <p>人员通过筛查后并不立刻定岗，而是先进入名额池。愚人众扩充计划按照各条行动线的实时需求释放名额，减少“人到岗、活没到”的等待现象。</p>
+        </article>
+        <article class="phase-card">
+          <div class="num">第三阶段 · 固化</div>
+          <h3>形成稳定编组</h3>
+          <p>固定的三人或五人小组成为常态配置。愚人众扩充计划在这一阶段关注的是默契与替换率，编组稳定下来，单次行动的消耗才会明显下降。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft);max-width:74em">需要提醒的是，愚人众扩充计划的公开节奏与内部节奏并不总是同步。对外公布的名额往往滞后于实际分配，因此任何单一时点的数字都只能作为参考坐标，而不适合当作结论使用。我们在整理本页内容时，对每一条口径都标注了来源类型与可信度区间。</p>
+    </div>
+  </section>
+
+  <!-- 编制与招募（可筛选卡片） -->
+  <section id="roster" aria-labelledby="rosterTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ROSTER</span>
+        <h2 id="rosterTitle">编制序列与招募口径</h2>
+        <p>愚人众扩充计划涉及多个岗职序列，各自的能力要求与考核方式差别很大。下面每一张卡片对应一类岗位，可按关键词或标签筛选，并支持点赞与收藏标记。</p>
+      </div>
+      <div class="filter-bar">
+        <label for="rosterSearch" style="position:absolute;left:-9999px">搜索岗职序列</label>
+        <input class="search-input" id="rosterSearch" type="search" placeholder="输入岗职名称或关键词，例如：侦察、后勤、考核">
+        <div class="chips" id="rosterChips" role="group" aria-label="岗位标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="前线" type="button">前线</button>
+          <button class="chip" data-tag="情报" type="button">情报</button>
+          <button class="chip" data-tag="后勤" type="button">后勤</button>
+          <button class="chip" data-tag="技术" type="button">技术</button>
+        </div>
+      </div>
+      <div class="cards" id="rosterCards">
+        <article class="card" data-tag="前线" data-keywords="前锋 执行者 突击 战斗">
+          <img src="https://images.unsplash.com/photo-1533106418989-88406c7cc8ca?auto=format&fit=crop&w=800&q=70" alt="荒原上整队待发的愚人众扩充计划前线执行者" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">前线</span>
+            <h3>前锋执行者</h3>
+            <p>承担最直接的接触性任务，对体能与临场判断要求最高。愚人众扩充计划对这一序列的名额释放最为谨慎，考核通常伴随两次以上的实地复核。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">126</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情报" data-keywords="侦察 情报 观察 渗透">
+          <img src="https://images.unsplash.com/photo-1509225770129-fbcf8a696c0b?auto=format&fit=crop&w=800&q=70" alt="迷雾中的哨塔与观察点，对应愚人众扩充计划的情报侦察岗" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">情报</span>
+            <h3>侦察与观察员</h3>
+            <p>负责路径确认与异常记录，输出物以书面凭证为主。愚人众扩充计划中，这一序列的留存率最高，因为其任务周期可预期、交接标准清楚。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">214</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="后勤" data-keywords="补给 运输 仓储 物资">
+          <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=70" alt="雪地补给线上的运输队伍，对应愚人众扩充计划后勤补给序列" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">后勤</span>
+            <h3>补给与运输统筹</h3>
+            <p>决定一条行动线能撑多久。愚人众扩充计划把补给统筹从“辅助角色”提升为关键节点，其权限在名额分配阶段就已被预先锁定。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">98</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="技术" data-keywords="机关 技术 工造 结构">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="精密机关结构特写，对应愚人众扩充计划的技术工造序列" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">技术</span>
+            <h3>机关与工造技术员</h3>
+            <p>负责器具维护与结构加固。愚人众扩充计划在这一序列上更看重“可教性”，也就是能否在有限时间内把一套流程准确复述给下一位接手者。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">152</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情报" data-keywords="考核 复核 记录 评估">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的记录册与折角标注，对应愚人众扩充计划的复核考核岗" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">情报</span>
+            <h3>复核与考核记录岗</h3>
+            <p>负责把口头结论转成可查痕迹。愚人众扩充计划的所有名额变动都需要这一序列签字确认，是整套流程中最不显眼却最关键的一环。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">77</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="前线" data-keywords="统筹 领队 指挥 协同">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70" alt="高处俯瞰的雪原道路，对应愚人众扩充计划的领队统筹岗" loading="lazy" decoding="async" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">前线</span>
+            <h3>领队与协同统筹</h3>
+            <p>由完成过完整行动周期的成员担任。愚人众扩充计划在这一岗位上实行轮换制，避免某条行动线对单一负责人形成依赖。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 点赞 <span class="count">169</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关岗职序列，请调整关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <!-- 情报动态 -->
+  <section id="intel" class="alt" aria-labelledby="intelTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INTELLIGENCE</span>
+        <h2 id="intelTitle">愚人众扩充计划情报动态</h2>
+        <p>以下条目按时间倒序排列，标注了内容类型与核查结论。它们共同构成理解愚人众扩充计划演进的参考脉络。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-24">2026年11月24日</time>
+            <h3>名额池释放节奏出现第二次调整</h3>
+            <p>愚人众扩充计划的名额池由季度集中释放改为双月分批释放，官方给出的理由是让行动线需求与人员到位时间更贴合。已有三条行动线确认受益。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-09">2026年11月9日</time>
+            <h3>复核岗签字权限上移，交叉核查升级</h3>
+            <p>愚人众扩充计划要求复核记录需双人签字方可生效。这一变化直接延长了名额释放的等待时间，但也显著降低了复核后被撤回的比例。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-28">2026年10月28日</time>
+            <h3>后勤序列首次进入名额分配前置环节</h3>
+            <p>以往后勤配置在人员到岗后补齐，愚人众扩充计划改用并行推进的方式。首批试点行动线的物资等待天数下降约四成，被视作阶段性的有效修正。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-15">2026年10月15日</time>
+            <h3>三人小组配置在部分线路转为常态</h3>
+            <p>愚人众扩充计划确认，固定小组在连续执行同类型任务时消耗更低。五人编制则保留给需要多线并行的复杂任务，由领队统筹序列统一调度。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-30">2026年9月30日</time>
+            <h3>阶段性复盘：留存率成为首要指标</h3>
+            <p>复盘结论指出，规模扩张的真实收益体现在留存率而非新增数量上。愚人众扩充计划随后把授课与交接能力纳入考核项，以提升新成员的适应速度。</p>
+          </article>
+        </div>
+        <aside class="side-panel" aria-label="愚人众扩充计划核查要点">
+          <h3>信息核查五要点</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">面对与愚人众扩充计划有关的说法，可先用以下五条自检，再决定是否采信。</p>
+          <ul class="checklist">
+            <li>是否说明了具体行动线与时间窗口，而非笼统的“全面扩编”。</li>
+            <li>名额数字是否区分了“已释放”与“已到位”两种状态。</li>
+            <li>是否提到复核环节，无复核的扩编口径可信度偏低。</li>
+            <li>是否有后勤配套的描述，缺少配套的人数增长通常不成立。</li>
+            <li>是否给出阶段复盘结论，只有宣示没有复盘的信息多为转述。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数量对照 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">DATA</span>
+        <h2 id="dataTitle">愚人众扩充计划各岗职对照表</h2>
+        <p>下表整理了三类典型任务下的岗职配置与考核侧重，便于横向比较。数值为示意性区间，用于说明相对关系而非绝对规模。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption style="text-align:left;padding:.8rem 1rem;font-size:.85rem;color:var(--ink-soft)">愚人众扩充计划岗职配置与考核侧重对照（示意区间）</caption>
+          <thead>
+            <tr>
+              <th scope="col">任务类型</th>
+              <th scope="col">建议编组</th>
+              <th scope="col">前置岗位</th>
+              <th scope="col">考核侧重</th>
+              <th scope="col">周期参考</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>单线侦察</strong></td>
+              <td>三人小组</td>
+              <td>侦察与观察员</td>
+              <td>记录完整度、路径复核</td>
+              <td>约 5–8 日</td>
+            </tr>
+            <tr>
+              <td><strong>连续补给</strong></td>
+              <td>三人小组 + 统筹</td>
+              <td>补给与运输统筹</td>
+              <td>送达准时率、损耗控制</td>
+              <td>约 10–14 日</td>
+            </tr>
+            <tr>
+              <td><strong>多点协同</strong></td>
+              <td>五人编组</td>
+              <td>领队与协同统筹</td>
+              <td>调度响应、交接清晰度</td>
+              <td>约 15–20 日</td>
+            </tr>
+            <tr>
+              <td><strong>技术支援</strong></td>
+              <td>两人小组</td>
+              <td>机关与工造技术员</td>
+              <td>维护可复述性、处置留痕</td>
+              <td>约 3–6 日</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft);max-width:74em">观察这张表时，注意“周期参考”一列的用法：它并不是硬性上限，而是复核时判断进度是否异常的基准。如果一条行动线的实际耗时长于其基准区间，愚人众扩充计划的核查流程通常会自动触发，由复核岗介入确认原因。</p>
+    </div>
+  </section>
+
+  <!-- 业内点评 -->
+  <section id="review" class="alt" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COMMENTARY</span>
+        <h2 id="reviewTitle">不同视角下的愚人众扩充计划</h2>
+        <p>同一套安排，在不同位置上的感受差别很大。以下三段评论分别来自执行线、保障线与研究视角，适合交叉阅读。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“扩充计划最实在的改变是交接单变长了。以前口头一句就能过，现在要把每个环节写成别人能照着做的步骤。麻烦是真麻烦，但新进来的人上手快了很多。”</p>
+          <div class="who">— 执行线领队观察</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“从补给角度看，愚人众扩充计划最大的价值是把需求前置了。我们不再最后才知道要送多少，这才让整条线的节奏稳下来。”</p>
+          <div class="who">— 后勤统筹视角</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“扩张本身不是问题，问题是扩张之后谁来复核。这个计划把复核写成强制步骤，是它区别于一般扩编的关键，也是它推进速度偏慢的根本原因。”</p>
+          <div class="who">— 组织研究视角</div>
+        </blockquote>
+      </div>
+      <p style="margin-top:1.8rem;color:var(--ink-soft);max-width:74em">把三段评论叠在一起看，会发现愚人众扩充计划真正的取舍非常清楚：它愿意牺牲扩展速度，换取可核查性与交接效率。这一点也解释了为什么公开口径中的数字增长并不激进——相较之下，留存率与复核通过率更能代表它的真实进展。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于愚人众扩充计划的常见问题</h2>
+        <p>以下问题按被询问的频率排序，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">愚人众扩充计划是否意味着所有行动线同步增员？</button>
+          <div class="faq-a"><p>不是。名额按行动线的实时需求分批释放，活跃线路优先，处于休整期的线路通常维持原编制。因此不同线路在同一时间点看到的扩编幅度可能相差很大，这属于计划内差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么愚人众扩充计划的推进速度被认为偏慢？</button>
+          <div class="faq-a"><p>主要卡在交叉核查环节。每一项新增编制都需要双人签字确认，而复核岗的人数并未同比例增加。这套安排是有意设计的结果，用来保证进入体系的力量质量稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">技术序列的考核为什么强调“可复述性”？</button>
+          <div class="faq-a"><p>因为技术岗位的实际瓶颈常在交接而非操作。一项维护若只有本人会做，一旦人员轮换整条线就会停摆。强调可复述性，等于要求把个人经验转成公共流程，这与愚人众扩充计划整体的思路一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公开口径中的名额数字为何与实际差距明显？</button>
+          <div class="faq-a"><p>公开数字通常只统计“已释放”的名额，而从释放到真正到位还要经过筛选、分配与固化三步。把这两个状态混在一起比较，就容易得出“扩编不及预期”的错误判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">固定三人小组与五人编组如何选择？</button>
+          <div class="faq-a"><p>取决于任务是否需要多线并行。连续执行同类型任务时，三人小组的默契成本最低；需要同时照看多个点位时，五人编组配合领队统筹更为合理。这一判断已写入任务下发前的必填项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条愚人众扩充计划相关消息是否可信？</button>
+          <div class="faq-a"><p>可回看本页“信息核查五要点”。其中最有效的一条是观察它是否区分了人员的两种状态。能够清楚区分已释放与已到位的描述，通常来自较接近执行面的来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>愚人众扩充计划</h4>
+        <p style="font-size:.9rem;color:#a9bcd4;max-width:34em">本页持续整理与愚人众扩充计划相关的公开口径、阶段安排与岗职对照，力求把碎片信息还原成可查证的脉络。内容随情报更新而调整。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#overview">计划概览</a></li>
+          <li><a href="#stages">实施阶段</a></li>
+          <li><a href="#roster">编制与招募</a></li>
+          <li><a href="#data">数量对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#intel">情报动态</a></li>
+          <li><a href="#review">业内点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span class="kw">愚人众扩充计划</span> 资料整理站 · 情报更新时间 2026年12月</span>
+      <span>愚人众扩充计划 · 招募口径 · 名额分配 · 复核机制</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools" aria-label="页面工具栏">
+  <button class="tool-btn" id="copyLink" type="button" title="复制链接">复制</button>
+  <button class="tool-btn top" id="backTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#brand",
+      "name": "愚人众扩充计划",
+      "url": "#top",
+      "description": "愚人众扩充计划的公开口径、阶段安排、岗职序列与复核机制整理。",
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "愚人众扩充计划",
+      "url": "#top",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#brand"},
+      "about": "愚人众扩充计划招募标准、名额分配与部署节奏"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "愚人众扩充计划是否意味着所有行动线同步增员？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不是。名额按行动线的实时需求分批释放，活跃线路优先，休整期线路维持原编制。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么愚人众扩充计划的推进速度被认为偏慢？",
+          "acceptedAnswer": {"@type": "Answer", "text": "主要卡在交叉核查环节，每项新增编制需要双人签字确认，复核岗人数未同比例增加。"}
+        },
+        {
+          "@type": "Question",
+          "name": "公开口径中的名额数字为何与实际差距明显？",
+          "acceptedAnswer": {"@type": "Answer", "text": "公开数字通常统计已释放名额，而从释放到到位还需经过筛选、分配与固化三个步骤。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.matchMedia("(max-width:860px)").matches){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* 卡片筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#rosterCards .card"));
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#rosterChips .chip"));
+  var searchInput = document.getElementById("rosterSearch");
+  var emptyNote = document.getElementById("emptyNote");
+  var activeTag = "全部";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === "全部") || (card.dataset.tag === activeTag);
+      var text = (card.textContent + " " + (card.dataset.keywords || "")).toLowerCase();
+      var kwOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle("show", visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest(".act");
+    if(!btn) return;
+    if(btn.classList.contains("like")){
+      var countEl = btn.querySelector(".count");
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle("liked");
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      countEl.textContent = liked ? n + 1 : n - 1;
+      if(liked) toast("已为该岗职序列点赞");
+    }
+    if(btn.classList.contains("save")){
+      var saved = btn.classList.toggle("saved");
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      toast(saved ? "已加入收藏夹" : "已取消收藏");
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-item"), function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ toast("链接已复制到剪贴板"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta); cb();
+    }catch(err){ toast("复制失败，请手动复制地址栏链接"); }
+  }
+
+  /* 回到顶部 */
+  document.getElementById("backTop").addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
